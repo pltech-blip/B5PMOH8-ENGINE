@@ -17,7 +17,7 @@ Open `index.html` in a browser, or serve this directory with any static web serv
 
 The site can be deployed to any static hosting provider, including GitHub Pages or a web host serving `index.html`.
 
-For the custom domain `b5pmoh8.com`, configure DNS and HTTPS with your hosting provider. Do not assume the domain is live until DNS and deployment are verified.
+The intended GitHub Pages address is `https://pltech-blip.github.io/B5PMOH8-ENGINE/`. This is a project-site URL; no custom `.com` domain is required.
 
 ## Forum integration
 
