@@ -149,3 +149,106 @@ body{
 .brand-crown{font-size:0}
 @media(max-width:1000px){.icon-crown{width:42px;height:42px}.quick-icon{width:35px;height:35px}}
 @media(max-width:760px){.icon-crown{width:36px;height:36px}.nav-icon{width:15px;height:15px}.quick-icon{width:30px;height:30px}}
+
+
+/* FUTURE SIGNAL — electric cyan / obsidian interface */
+:root{
+  --ink:#030712;--navy:#071426;--panel:#081a30;
+  --gold:#28d9ff;--gold-light:#b8f5ff;
+  --line:rgba(24,190,255,.62);--white:#eefaff;--muted:#9db9ce;
+  --frame-gold:#20cfff;--frame-bright:#b8f5ff;--frame-shadow:#075a89;
+}
+body{
+  background:radial-gradient(ellipse at 50% -12%,rgba(0,150,255,.2),transparent 55%),#030712;
+  color:#eaf8ff;
+}
+.site-header{
+  background:linear-gradient(180deg,#020711 0%,#071a32 52%,#020916 100%);
+  border-top:1px solid #5eeaff;border-bottom:1px solid #16caff;
+  box-shadow:inset 0 1px 0 #b8f5ff55, inset 0 -1px 0 #087eb8,0 8px 30px #000d,0 2px 22px #00bfff22;
+}
+.site-header:before,.site-header:after{
+  content:"";width:34px;height:34px;top:50%;border:1px solid #1acfff;
+  transform:translateY(-50%) rotate(45deg);background:#071a32;
+  box-shadow:0 0 12px #00cfff66,inset 0 0 10px #00bfff22;
+}
+.site-header:before{left:16px}.site-header:after{right:16px}
+.brand-crown{filter:drop-shadow(0 0 7px #00cfff)}
+.brand-wordmark{font-family:Manrope,Arial,sans-serif}
+.brand-wordmark strong{color:#f2fbff;text-shadow:0 0 12px #00bfff99;letter-spacing:1.5px}
+.brand-wordmark small{color:#20d9ff;border-color:#12bfff;letter-spacing:6px}
+.main-nav a{font-family:Manrope,Arial,sans-serif;font-weight:700;letter-spacing:.2px}
+.main-nav a:hover,.main-nav a.active{color:#76edff;text-shadow:0 0 12px #00cfff}
+.main-nav a.active{border-color:#25d9ff;box-shadow:0 8px 12px -11px #00d9ff}
+.nav-icon,.tiny-icon,.ui-icon,.heading-icon,.search-button{color:#67eaff}
+.button{
+  color:#001321;background:linear-gradient(135deg,#b9f8ff,#25d5ff 48%,#087bc4);
+  border:1px solid #b8f7ff;border-radius:4px;outline:1px solid #078bc1;
+  box-shadow:inset 0 1px 0 #fff,inset 0 -3px 12px #0075a966,0 0 10px #00cfff88,0 0 28px #00aaff44;
+  text-shadow:none;clip-path:none;
+}
+.button:hover{filter:brightness(1.13);box-shadow:0 0 14px #00d9ff,0 0 32px #00aaff66}
+.button-icon{color:#00334b}
+.hero{
+  border-top:1px solid #7df0ff;border-bottom:1px solid #15caff;
+  outline:1px solid #0879b4;outline-offset:-8px;
+  box-shadow:inset 0 0 0 1px #9af5ff44,inset 0 0 60px #00aaff18,0 12px 35px #000b;
+}
+.hero:before,.hero:after{border-color:#61eaff;filter:drop-shadow(0 0 8px #00cfff)}
+.hero-shade{
+  background:linear-gradient(90deg,rgba(2,8,20,.96) 0%,rgba(2,12,28,.83) 36%,rgba(2,12,28,.2) 76%,rgba(2,12,28,.16) 100%),linear-gradient(0deg,#030712 0%,transparent 20%,transparent 84%,#03071299 100%);
+}
+.welcome,.hero h1,.hero-tagline,.hero-description{font-family:Manrope,Arial,sans-serif;font-style:normal;text-shadow:0 2px 8px #000,0 0 18px #00aaff55}
+.welcome{font-weight:700;color:#eafaff}
+.hero h1{color:#f1fbff;letter-spacing:-1.5px;text-shadow:0 2px 0 #07547a,0 0 22px #00bfff99}
+.hero-tagline{color:#78eaff;font-weight:800}
+.hero-tagline b{color:#d7fbff}
+.hero-description{color:#e1f6ff}
+.quick-links{padding-top:15px}
+.quick-card,.panel,.feature-banner{
+  border:1px solid #149dce;border-radius:5px;
+  background:linear-gradient(145deg,rgba(9,32,57,.98),rgba(3,12,27,.99));
+  box-shadow:inset 0 0 0 1px #7deaff22,inset 0 0 24px #00aaff12,0 8px 24px #000a,0 0 14px #00bfff14;
+}
+.quick-card:before,.panel:before,.feature-banner:before{inset:5px;border:1px solid #21bfe344}
+.quick-card:after,.panel:after,.feature-banner:after{content:"";display:none}
+.quick-card:hover{border-color:#a5f5ff;background:linear-gradient(145deg,#0c3558,#06172d);box-shadow:0 0 18px #00bfff55,inset 0 0 22px #00bfff1c}
+.quick-icon{color:#69eaff;filter:drop-shadow(0 0 7px #00bfff)}
+.quick-card strong{font-family:Manrope,Arial,sans-serif;color:#f0fbff}
+.quick-card small{color:#a9c9dc}
+.panel{padding:18px}
+.panel-heading{border-color:#1a9cc8}
+.panel-heading:after{background:linear-gradient(90deg,#8cf2ff,#0879b5,transparent)}
+.panel-heading h2{font-family:Manrope,Arial,sans-serif;color:#dffaff;text-shadow:0 0 12px #00bfff55}
+.panel-heading>a{color:#62e8ff}
+.discussion-row,.event-row{border-color:#36b9e022}
+.discussion-row strong,.event-row strong{color:#eaf8ff}
+.discussion-row small,.event-row small{color:#a2bfd3}
+.discussion-row>b{color:#45ddff}
+.bubble,.date{border:1px solid #20b9e6;background:linear-gradient(145deg,#10456b,#071a31);box-shadow:0 0 12px #00bfff22}
+.bubble svg{stroke:#9bf2ff}
+.date{color:#9bf2ff}
+.panel-note{color:#88a8bd}
+.feature-banner{outline:1px solid #087fb4;outline-offset:-7px}
+.banner-copy h2{font-family:Manrope,Arial,sans-serif;color:#f1fbff;text-shadow:0 0 16px #00bfff88}
+.banner-copy p{font-family:Manrope,Arial,sans-serif;color:#b9eaff}
+.mini-label{color:#66eaff}
+.below{border-color:#168ebc}
+.below:before,.below:after{color:#62eaff;text-shadow:0 0 10px #00cfff}
+.below h2,.join-inner h2{font-family:Manrope,Arial,sans-serif}
+.below h2 em,.join-inner h2 em{color:#6beaff}
+.below p{color:#a8c3d5}
+.below-links a{border:1px solid #168fbd;border-radius:4px;background:linear-gradient(135deg,#0c2a48,#061326);box-shadow:inset 0 0 0 1px #56dfff22}
+.below-links a span{color:#69eaff}
+.join-section{border-color:#1bb7e5;background:radial-gradient(ellipse at center,#0c3152 0%,#071a30 52%,#030712 100%);box-shadow:inset 0 0 70px #00aaff18}
+.join-inner p{font-family:Manrope,Arial,sans-serif;color:#a9eaff}
+.site-footer{border-color:#17b9e9;background:linear-gradient(180deg,#071a30,#020711);box-shadow:inset 0 5px 24px #000b}
+.site-footer>p{font-family:Manrope,Arial,sans-serif;color:#a8c9db}
+.footer-bottom{border-color:#168db944;color:#789bb2}
+.menu-toggle{color:#67eaff}
+@media(max-width:760px){
+ .site-header:before{left:5px}.site-header:after{right:5px}
+ .main-nav{background:#041326;border-color:#159dca;box-shadow:0 12px 25px #000b}
+ .hero:before,.hero:after{border-color:#60eaff}
+ .hero-shade{background:linear-gradient(90deg,#020a18f2,#03152bd9 68%,#03152b55),linear-gradient(0deg,#030712 0%,transparent 25%)}
+}
