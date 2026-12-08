@@ -131,3 +131,21 @@ body{
  .hero:before,.hero:after{width:42px;height:42px}
  .quick-card:after,.panel:after,.feature-banner:after{font-size:10px}
 }
+
+/* Custom heraldic icon system: warm gold linework on midnight blue */
+.icon-crown{width:48px;height:48px;display:block;flex:none;fill:rgba(231,185,78,.14);stroke:#ffe3a0;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.nav-icon,.tiny-icon,.ui-icon,.button-icon,.heading-icon{display:inline-block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nav-icon{width:16px;height:16px;vertical-align:-3px;margin-right:5px;color:#e9c36b}
+.tiny-icon{width:12px;height:12px;vertical-align:-2px;color:#dcb65e}
+.ui-icon{width:23px;height:23px}
+.menu-toggle .ui-icon{width:25px;height:25px;color:#f1cf7a}
+.button-icon{width:17px;height:17px;color:#51330d}
+.button .arrow-icon{font-size:18px;line-height:1;margin-left:3px}
+.quick-icon{width:42px;height:42px;flex:none;fill:none;stroke:#ffdc82;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px #dca83c77)}
+.panel-heading h2{display:flex;align-items:center;gap:8px}
+.heading-icon{width:18px;height:18px;color:#f2d17b;stroke-width:1.7}
+.bubble svg{width:17px;height:17px;fill:none;stroke:#ffdf8b;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.search-button{color:#f3d27e}
+.brand-crown{font-size:0}
+@media(max-width:1000px){.icon-crown{width:42px;height:42px}.quick-icon{width:35px;height:35px}}
+@media(max-width:760px){.icon-crown{width:36px;height:36px}.nav-icon{width:15px;height:15px}.quick-icon{width:30px;height:30px}}
